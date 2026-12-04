@@ -12,7 +12,7 @@ Omniverse is a marketplace for Black-owned businesses and customers who want to 
 
 ## My contribution
 
-I'm **Saad Shakeel**, the Full-Stack Software Engineer behind [SaadStack](https://www.saadstack.net). I built the marketplace foundations described in my portfolio.
+I'm **Saad Shakeel**, a Full-Stack Software Engineer. [SaadStack](https://www.saadstack.net) is my personal portfolio. I built the marketplace foundations described in my portfolio.
 
 - Customer and vendor account architecture.
 - Store onboarding and private storefront previews.
